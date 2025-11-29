@@ -1,0 +1,30 @@
+# Entornos virtuales
+venv/
+/venv/
+.venv/
+/.venv/
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de base de datos
+*.sqlite3
+db.json
+
+# Archivos de uploads
+backend/uploads/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Archivos de dependencias de Node.js
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
